@@ -16,6 +16,6 @@ abc = 1
 - hello
 - hello
 
-- [ ] task one
-- [ ] task two
+- [ x] task one
+- [x ] task two
 - [ ] task three
